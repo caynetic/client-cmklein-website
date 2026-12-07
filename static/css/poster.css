@@ -128,6 +128,7 @@ mark { color: var(--ink); background: var(--lime); padding: 0 .06em; }
 .feature-teaser-copy { padding: 42px 34px; border-right: var(--rule); }
 .feature-teaser-copy h2 { font-size: clamp(38px, 4vw, 62px); line-height: 1.05; letter-spacing: -.06em; font-weight: 700; margin: 20px 0; }
 .feature-teaser-copy p { color: var(--muted); max-width: 510px; margin-bottom: 27px; }
+.feature-teaser-copy p a { text-decoration: underline; text-underline-offset: 3px; }
 .project-overview { min-width: 0; margin: 0; padding: 30px; background: var(--archive); display: flex; flex-direction: column; justify-content: center; }
 .project-overview .plate-title { width: 100%; }
 .project-overview picture { display: block; }
